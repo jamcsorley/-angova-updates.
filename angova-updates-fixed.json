@@ -2,28 +2,28 @@
   "schema": 1,
   "apps": {
     "main": {
-      "version": "2.11",
-      "versionCode": 22,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.11.apk",
-      "sha256": "5bb1ad17a48007df1b167d919aadacf32f74c41151b48eb7a0ea0be60edcc15a",
+      "version": "2.12",
+      "versionCode": 23,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.12.apk",
+      "sha256": "6bb5e77dbf453aff2fe28ecb81915e0fc0f19336713eb93c5b001d15e7feb76a",
       "size": 2475773,
-      "changelog": "In-app updates (Settings -> Updates) and one-tap encrypted backup/restore (Settings -> Backup & restore), so a dead phone no longer means losing her memories, health journal, or work notes."
+      "changelog": "Update address built in \u2014 no pasting needed. She checks for new versions once a day and can install them herself (Android still asks you to confirm). Plus one-tap encrypted backup/restore in Settings, so a dead phone no longer means losing her memories, health journal, or work notes."
     },
     "doc": {
-      "version": "2.7",
-      "versionCode": 18,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaDoc-v2.7.apk",
-      "sha256": "db3520dcd7bcc3be91974856f9976395042321335dacc9733433c09805b762a8",
+      "version": "2.8",
+      "versionCode": 19,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaDoc-v2.8.apk",
+      "sha256": "b3eda84056d7a7983453ee0a6b611473ecba63ef5fb0be1a8eae52aa0e6c721c",
       "size": 2533117,
-      "changelog": "In-app updates (Settings -> Updates) and one-tap encrypted backup/restore (Settings -> Backup & restore), so a dead phone no longer means losing her memories, health journal, or work notes."
+      "changelog": "Update address built in \u2014 no pasting needed. She checks for new versions once a day and can install them herself (Android still asks you to confirm). Plus one-tap encrypted backup/restore in Settings, so a dead phone no longer means losing her memories, health journal, or work notes."
     },
     "work": {
-      "version": "2.0",
-      "versionCode": 11,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaWork-v2.0.apk",
-      "sha256": "cf27442f875315c11cc03c72fc5998d517b57ae18834e269d7564573cc121490",
+      "version": "2.1",
+      "versionCode": 12,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaWork-v2.1.apk",
+      "sha256": "bca270709c143dda6edba36e9dbb9fc8e75bcb4a5a70823a00be39e342cfbef6",
       "size": 825271,
-      "changelog": "In-app updates (Settings -> Updates) and one-tap encrypted backup/restore (Settings -> Backup & restore), so a dead phone no longer means losing her memories, health journal, or work notes."
+      "changelog": "Update address built in \u2014 no pasting needed. She checks for new versions once a day and can install them herself (Android still asks you to confirm). Plus one-tap encrypted backup/restore in Settings, so a dead phone no longer means losing her memories, health journal, or work notes."
     }
   }
 }
