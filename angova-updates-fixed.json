@@ -2,28 +2,28 @@
   "schema": 1,
   "apps": {
     "main": {
-      "version": "2.12",
-      "versionCode": 23,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.12.apk",
-      "sha256": "6bb5e77dbf453aff2fe28ecb81915e0fc0f19336713eb93c5b001d15e7feb76a",
-      "size": 2475773,
-      "changelog": "Update address built in \u2014 no pasting needed. She checks for new versions once a day and can install them herself (Android still asks you to confirm). Plus one-tap encrypted backup/restore in Settings, so a dead phone no longer means losing her memories, health journal, or work notes."
+      "version": "2.13",
+      "versionCode": 24,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.13.apk",
+      "sha256": "69eb02b25410dbec03e110b9bb6d3ceed90bc79cc2a9be7d06d6ef93a6002e52",
+      "size": 2479869,
+      "changelog": "Hidden advanced settings: your API key, the update address, auto-updates and backup/restore now live tucked away in Settings \u2192 \ud83d\udd12 Advanced (collapsed), so they don't get tapped by accident. Angova Doc also auto-backs-up every 12 hours when the app is opened (saved on this phone in Downloads, never with your key, not cloud sync). Updates still check daily and the update notice still appears in chat."
     },
     "doc": {
-      "version": "2.8",
-      "versionCode": 19,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaDoc-v2.8.apk",
-      "sha256": "b3eda84056d7a7983453ee0a6b611473ecba63ef5fb0be1a8eae52aa0e6c721c",
-      "size": 2533117,
-      "changelog": "Update address built in \u2014 no pasting needed. She checks for new versions once a day and can install them herself (Android still asks you to confirm). Plus one-tap encrypted backup/restore in Settings, so a dead phone no longer means losing her memories, health journal, or work notes."
+      "version": "2.9",
+      "versionCode": 20,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaDoc-v2.9.apk",
+      "sha256": "d25020d898f4f51177df3b83103e6a0080853e2b6ebe4c42e074179e25383885",
+      "size": 2537213,
+      "changelog": "Hidden advanced settings: your API key, the update address, auto-updates and backup/restore now live tucked away in Settings \u2192 \ud83d\udd12 Advanced (collapsed), so they don't get tapped by accident. Angova Doc also auto-backs-up every 12 hours when the app is opened (saved on this phone in Downloads, never with your key, not cloud sync). Updates still check daily and the update notice still appears in chat."
     },
     "work": {
-      "version": "2.1",
-      "versionCode": 12,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaWork-v2.1.apk",
-      "sha256": "bca270709c143dda6edba36e9dbb9fc8e75bcb4a5a70823a00be39e342cfbef6",
-      "size": 825271,
-      "changelog": "Update address built in \u2014 no pasting needed. She checks for new versions once a day and can install them herself (Android still asks you to confirm). Plus one-tap encrypted backup/restore in Settings, so a dead phone no longer means losing her memories, health journal, or work notes."
+      "version": "2.2",
+      "versionCode": 13,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaWork-v2.2.apk",
+      "sha256": "d9fdfde725501c968151336b58da238002b9d94968289da262fd78d063769747",
+      "size": 829367,
+      "changelog": "Hidden advanced settings: your API key, the update address, auto-updates and backup/restore now live tucked away in Settings \u2192 \ud83d\udd12 Advanced (collapsed), so they don't get tapped by accident. Angova Doc also auto-backs-up every 12 hours when the app is opened (saved on this phone in Downloads, never with your key, not cloud sync). Updates still check daily and the update notice still appears in chat."
     }
   }
 }
