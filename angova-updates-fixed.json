@@ -2,20 +2,20 @@
   "schema": 1,
   "apps": {
     "main": {
-      "version": "2.13",
-      "versionCode": 24,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.13.apk",
-      "sha256": "69eb02b25410dbec03e110b9bb6d3ceed90bc79cc2a9be7d06d6ef93a6002e52",
-      "size": 2479869,
-      "changelog": "Hidden advanced settings: your API key, the update address, auto-updates and backup/restore now live tucked away in Settings \u2192 \ud83d\udd12 Advanced (collapsed), so they don't get tapped by accident. Angova Doc also auto-backs-up every 12 hours when the app is opened (saved on this phone in Downloads, never with your key, not cloud sync). Updates still check daily and the update notice still appears in chat."
+      "version": "2.14",
+      "versionCode": 25,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.14.apk",
+      "sha256": "fd35442ccfeb674a41d33f8114a4eac90d251b5ed69b0fc19f369592a710cd44",
+      "size": 2520956,
+      "changelog": "Smart home: unified Home panel with LG webOS TV control (discover/pair by room, Wake-on-LAN, voice + remote, Netflix/apps, HDMI, volume) and bedroom FanLamp fan learn/replay, scenes (movie night, goodnight, I'm home, all off), setup wizard. Appearance: 8 themes, 4 layouts, text-size slider, day/night auto-theme (Paper by day, Midnight at night), and a new avatar picker - tap her picture or Settings > Appearance > Avatar: pink wireframe, friendly robot, cat, owl, ghost, dragon, flower, glowing orb, doctor robot, chicken, or your own photo (stays on this phone, never in backups); voice: 'change your avatar to a cat'. Tidier tools row with More button, mic always bottom thumb-reachable, long-press app-icon shortcuts for Home / TV remote / Translate. Living-room lights open Google Home/Cree."
     },
     "doc": {
-      "version": "2.9",
-      "versionCode": 20,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaDoc-v2.9.apk",
-      "sha256": "d25020d898f4f51177df3b83103e6a0080853e2b6ebe4c42e074179e25383885",
-      "size": 2537213,
-      "changelog": "Hidden advanced settings: your API key, the update address, auto-updates and backup/restore now live tucked away in Settings \u2192 \ud83d\udd12 Advanced (collapsed), so they don't get tapped by accident. Angova Doc also auto-backs-up every 12 hours when the app is opened (saved on this phone in Downloads, never with your key, not cloud sync). Updates still check daily and the update notice still appears in chat."
+      "version": "2.10",
+      "versionCode": 21,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaDoc-v2.10.apk",
+      "sha256": "180f997ae2a652049fcc08f0e226a646e8f06af7d0404cab58f9741bbfe2a3ea",
+      "size": 2545540,
+      "changelog": "Smoother, more human voice for Angel (Google voice engine preferred, optional online human voice in Settings, medicine names spoken carefully) plus Appearance: background themes, Classic/Compact/Big & Simple layouts, and text size. Paper-white classic look stays the default."
     },
     "work": {
       "version": "2.2",
