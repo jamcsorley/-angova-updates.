@@ -10,12 +10,12 @@
       "changelog": "Smart home: unified Home panel with LG webOS TV control (discover/pair by room, Wake-on-LAN, voice + remote, Netflix/apps, HDMI, volume) and bedroom FanLamp fan learn/replay, scenes (movie night, goodnight, I'm home, all off), setup wizard. Appearance: 8 themes, 4 layouts, text-size slider, day/night auto-theme (Paper by day, Midnight at night), and a new avatar picker - tap her picture or Settings > Appearance > Avatar: pink wireframe, friendly robot, cat, owl, ghost, dragon, flower, glowing orb, doctor robot, chicken, or your own photo (stays on this phone, never in backups); voice: 'change your avatar to a cat'. Tidier tools row with More button, mic always bottom thumb-reachable, long-press app-icon shortcuts for Home / TV remote / Translate. Living-room lights open Google Home/Cree."
     },
     "doc": {
-      "version": "2.10",
-      "versionCode": 21,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaDoc-v2.10.apk",
-      "sha256": "180f997ae2a652049fcc08f0e226a646e8f06af7d0404cab58f9741bbfe2a3ea",
-      "size": 2545540,
-      "changelog": "Smoother, more human voice for Angel (Google voice engine preferred, optional online human voice in Settings, medicine names spoken carefully) plus Appearance: background themes, Classic/Compact/Big & Simple layouts, and text size. Paper-white classic look stays the default."
+      "version": "2.32",
+      "versionCode": 43,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaDoc-v2.32.apk",
+      "sha256": "26db44c414149415ac8206151d82e921c7f5231b57ef07cac3f2ec32903e2cbd",
+      "size": 2566287,
+      "changelog": "Simpler for Angel: just Talk and My Health, one box at a time full-screen with a back arrow, e-book colors with the doctor robot. Everything autosaves (small Edit, no Save buttons), weight in pounds only, calendar day tap prompts for visit/symptoms/pain/reminder/appointment with month tally. Ask in chat: illness, medicine, or word lookups and internet search with sources. Connect MyChart: sign in on your hospital's own page and records come straight to this phone (read-only, stays on device). Auto-read is off until you tap Read to me."
     },
     "work": {
       "version": "2.2",
