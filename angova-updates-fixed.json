@@ -10,12 +10,12 @@
       "changelog": "Rude-back banter: if you're rude to her first, she roasts back playfully. Voice fixes included."
     },
     "doc": {
-      "version": "2.48",
-      "versionCode": 59,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaDoc-v2.48.apk",
-      "sha256": "6756cda524fc51e3090d161b66e7b1f9f9abf1de6841596e5948b8b40d9019ef",
+      "version": "2.51",
+      "versionCode": 62,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaDoc-v2.51.apk",
+      "sha256": "0369854f1c12f91c4207650fde870f441ef2e4fc02282a196919e8c5553e4ac0",
       "size": 2603709,
-      "changelog": "Fix: My Health and Settings open again. Save to notes is now a small button below each reply, so it never covers the wording. Insurance & Doctors organized, Settings condensed, wording shortened."
+      "changelog": "Free chat brain upgraded (safer emergencies, deeper chart answers), no key needed for chat; saved key only for camera/scan. Settings simplified."
     },
     "work": {
       "version": "2.2",
