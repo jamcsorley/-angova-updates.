@@ -2,12 +2,12 @@
   "schema": 1,
   "apps": {
     "main": {
-      "version": "2.21",
-      "versionCode": 32,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.21.apk",
-      "sha256": "0e537f155f31b615fd4654ed5faf934d20644a4b764246da8c789ee5101eba13",
+      "version": "2.22",
+      "versionCode": 33,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.22.apk",
+      "sha256": "559f521506fd439f9c2ebdf1077fea156aa8cd0c346ea3e835275eb41bb99b7e",
       "size": 2558006,
-      "changelog": "Aura voices: pick Aura 1, Aura 2 Luna, or Aura 2 Asteria in Settings, or the device voice that works offline. Internet search fixed. Drawing fixed with a free cloud artist."
+      "changelog": "Fix: Aura voices and cloud drawing now work on the phone (they were silently failing in v2.21). Pick Aura 1, Aura 2 Luna, or Aura 2 Asteria in Settings, or the device voice offline. Ask her to draw something."
     },
     "doc": {
       "version": "2.55",
