@@ -2,12 +2,12 @@
   "schema": 1,
   "apps": {
     "main": {
-      "version": "2.14",
-      "versionCode": 25,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.14.apk",
-      "sha256": "fd35442ccfeb674a41d33f8114a4eac90d251b5ed69b0fc19f369592a710cd44",
-      "size": 2520956,
-      "changelog": "Smart home: unified Home panel with LG webOS TV control (discover/pair by room, Wake-on-LAN, voice + remote, Netflix/apps, HDMI, volume) and bedroom FanLamp fan learn/replay, scenes (movie night, goodnight, I'm home, all off), setup wizard. Appearance: 8 themes, 4 layouts, text-size slider, day/night auto-theme (Paper by day, Midnight at night), and a new avatar picker - tap her picture or Settings > Appearance > Avatar: pink wireframe, friendly robot, cat, owl, ghost, dragon, flower, glowing orb, doctor robot, chicken, or your own photo (stays on this phone, never in backups); voice: 'change your avatar to a cat'. Tidier tools row with More button, mic always bottom thumb-reachable, long-press app-icon shortcuts for Home / TV remote / Translate. Living-room lights open Google Home/Cree."
+      "version": "2.15",
+      "versionCode": 26,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.15.apk",
+      "sha256": "ae326064168d842b2f9bc9cd6a53d419546f60ac0fbbe05852485e2a1d093992",
+      "size": 2533306,
+      "changelog": "PC parity: Curiosity Mode (read-only explore, opinions/likes/dislikes, go explore, pause/frequency/topic list, auto-explore while open), web search in chat with sources, timers/reminders while open, saved list, diary/memory panel, PC backgrounds, video frame watching, read-text picture pick. Home/avatar kept. Honest limits: cloud brain, tap-to-talk, no always-wake/background timers."
     },
     "doc": {
       "version": "2.32",
