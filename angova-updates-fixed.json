@@ -10,12 +10,12 @@
       "changelog": "PC parity: Curiosity Mode (read-only explore, opinions/likes/dislikes, go explore, pause/frequency/topic list, auto-explore while open), web search in chat with sources, timers/reminders while open, saved list, diary/memory panel, PC backgrounds, video frame watching, read-text picture pick. Home/avatar kept. Honest limits: cloud brain, tap-to-talk, no always-wake/background timers."
     },
     "doc": {
-      "version": "2.33",
-      "versionCode": 44,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaDoc-v2.33.apk",
-      "sha256": "ed2b708f0c7069dc20eccc07459f74f8a9db16fb96268a7135ebfdeb61570f51",
-      "size": 2570453,
-      "changelog": "Talk chat now uses a short summary of your chart (conditions, medicines, allergies, recent labs/vitals, upcoming appointments) to suggest and compare ALL plausible possible illnesses: why each fits or does not fit, signs that tell them apart, and tests/questions for your doctor. Educational, not a definite diagnosis. Settings has a Chart in Talk chat on/off toggle (on by default). No more routine 911 suggestions \u2014 emergency wording only for true red-flag symptoms."
+      "version": "2.37",
+      "versionCode": 48,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaDoc-v2.37.apk",
+      "sha256": "112af0a1b550c2c316aa24d03eb1a14514e0c0b70e1b9bdf5e217e1c4902742b",
+      "size": 2582876,
+      "changelog": "Longer Talk thread (keeps 1,000 messages), Share with Josh button so Angel can send Josh an encrypted copy to review, Saved notes search/pin/share, and a small Save to notes button in the top-right corner of each Doc reply - one tap, no copy/paste. Chart-aware possible-illness comparisons kept."
     },
     "work": {
       "version": "2.2",
