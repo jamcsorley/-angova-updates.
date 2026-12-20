@@ -2,12 +2,12 @@
   "schema": 1,
   "apps": {
     "main": {
-      "version": "2.24",
-      "versionCode": 35,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.24.apk",
-      "sha256": "a795daee54d7434d0906ac8831c46b274b81fde9af03150fc34424f2a9aebd4e",
+      "version": "2.25",
+      "versionCode": 36,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.25.apk",
+      "sha256": "01443e0f45778f3ce2f07e2b124137b345598b5fe09825fbe23918c5cbba1532",
       "size": 2566198,
-      "changelog": "\ud83d\udcec Send my chat to my PC: \ud83c\udf93 Teach \u2192 Send my chat to my PC sends your phone chat, passphrase-encrypted, through the mailbox to desktop Angova, who imports it and picks up the conversation. Chat words only \u2014 no key, memories, or pictures."
+      "changelog": "\ud83c\udf31 Trial settings locked simple: keyless testers see looks, voice, memory and a simple Updates check only \u2014 brain, rename, smart-home, backup/restore and update-address controls are hidden so nothing can break her. Adding your own free key unlocks everything."
     },
     "doc": {
       "version": "2.55",
