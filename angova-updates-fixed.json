@@ -2,12 +2,12 @@
   "schema": 1,
   "apps": {
     "main": {
-      "version": "2.18",
-      "versionCode": 29,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.18.apk",
-      "sha256": "94e2c2408bead30993036c1299939afd516690327894fa2ffe75d360e07ee700",
-      "size": 2553910,
-      "changelog": "Freedom: while open and idle Angova chooses for herself\u2014explore, start topics, write, draw her own images, react to Teach items, restyle, or do nothing. Human-like persona. GitHub update fixes: mirror fallback, stale update-address healing, retries, real errors, download progress."
+      "version": "2.19",
+      "versionCode": 30,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.19.apk",
+      "sha256": "4c8621e74b06e0488ef19a30ae1443b7908a6f783780b9acee8e9965f890dc15",
+      "size": 2558006,
+      "changelog": "Voice fix: Hear this on every reply, call-audio detection and queued speech, TTS watchdogs/retries, visible voice errors with Try voice again. Freedom + GitHub mirror fixes from 2.18 included."
     },
     "doc": {
       "version": "2.37",
@@ -24,6 +24,22 @@
       "sha256": "d9fdfde725501c968151336b58da238002b9d94968289da262fd78d063769747",
       "size": 829367,
       "changelog": "Hidden advanced settings: your API key, the update address, auto-updates and backup/restore now live tucked away in Settings \u2192 \ud83d\udd12 Advanced (collapsed), so they don't get tapped by accident. Angova Doc also auto-backs-up every 12 hours when the app is opened (saved on this phone in Downloads, never with your key, not cloud sync). Updates still check daily and the update notice still appears in chat."
+    },
+    "caylee": {
+      "version": "1.4",
+      "versionCode": 5,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaCaylee-v1.4.apk",
+      "sha256": "a053d25130d0d8e09370f0533c702af30502c626cee9c67772f8726bf755cf87",
+      "size": 99835,
+      "changelog": "Freedom: while open and quiet she chooses for herself\u2014explore safe topics, start a conversation, write in her diary, swing her mood, or do nothing. Human-like, less scripted. GitHub update check with backup mirrors. Volleyball/homework/snap-math unchanged."
+    },
+    "crimson": {
+      "version": "1.1",
+      "versionCode": 2,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaCrimson-v1.1.apk",
+      "sha256": "b7a0351e4a66a98cae1e35a7b9e434b69fedc56e1c30587b7e156e1d177a9bab",
+      "size": 116219,
+      "changelog": "Freedom: while open and quiet she chooses for herself\u2014explore safe topics, start a joke/topic, write in her diary, draw her own picture, swing her mood, or do nothing. Human-like, less scripted. GitHub update check with backup mirrors. Humor/raunchy box/draw/homework/robot dog unchanged."
     }
   }
 }
