@@ -10,12 +10,12 @@
       "changelog": "PC parity: Curiosity Mode (read-only explore, opinions/likes/dislikes, go explore, pause/frequency/topic list, auto-explore while open), web search in chat with sources, timers/reminders while open, saved list, diary/memory panel, PC backgrounds, video frame watching, read-text picture pick. Home/avatar kept. Honest limits: cloud brain, tap-to-talk, no always-wake/background timers."
     },
     "doc": {
-      "version": "2.32",
-      "versionCode": 43,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaDoc-v2.32.apk",
-      "sha256": "26db44c414149415ac8206151d82e921c7f5231b57ef07cac3f2ec32903e2cbd",
-      "size": 2566287,
-      "changelog": "Simpler for Angel: just Talk and My Health, one box at a time full-screen with a back arrow, e-book colors with the doctor robot. Everything autosaves (small Edit, no Save buttons), weight in pounds only, calendar day tap prompts for visit/symptoms/pain/reminder/appointment with month tally. Ask in chat: illness, medicine, or word lookups and internet search with sources. Connect MyChart: sign in on your hospital's own page and records come straight to this phone (read-only, stays on device). Auto-read is off until you tap Read to me."
+      "version": "2.33",
+      "versionCode": 44,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaDoc-v2.33.apk",
+      "sha256": "ed2b708f0c7069dc20eccc07459f74f8a9db16fb96268a7135ebfdeb61570f51",
+      "size": 2570453,
+      "changelog": "Talk chat now uses a short summary of your chart (conditions, medicines, allergies, recent labs/vitals, upcoming appointments) to suggest and compare ALL plausible possible illnesses: why each fits or does not fit, signs that tell them apart, and tests/questions for your doctor. Educational, not a definite diagnosis. Settings has a Chart in Talk chat on/off toggle (on by default). No more routine 911 suggestions \u2014 emergency wording only for true red-flag symptoms."
     },
     "work": {
       "version": "2.2",
