@@ -26,12 +26,12 @@
       "changelog": "Hidden advanced settings: your API key, the update address, auto-updates and backup/restore now live tucked away in Settings \u2192 \ud83d\udd12 Advanced (collapsed), so they don't get tapped by accident. Angova Doc also auto-backs-up every 12 hours when the app is opened (saved on this phone in Downloads, never with your key, not cloud sync). Updates still check daily and the update notice still appears in chat."
     },
     "caylee": {
-      "version": "1.5",
-      "versionCode": 6,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaCaylee-v1.5.apk",
-      "sha256": "7812ce4e30fb468db6e583a0bee27c31e20d8182f8e6722aec17ee1818ad7401",
-      "size": 108027,
-      "changelog": "Teach Angova: share links/pictures in, send a teach file to Dad's PC. Freedom + Teach now in Settings, polished look."
+      "version": "1.6",
+      "versionCode": 7,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaCaylee-v1.6.apk",
+      "sha256": "c56aae90574e9c58a1af62051af520811bdce2318acf2d6ca5637e9479b3018b",
+      "size": 95739,
+      "changelog": "Pink + light silver volleyball look, live volleyball while open (45s, LIVE first, sources), FieldLevel + Hudl progress links + progress log + ranking watch, smooth natural voice with preview/Hear this, faster/cached."
     },
     "crimson": {
       "version": "1.2",
