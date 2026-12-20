@@ -2,12 +2,12 @@
   "schema": 1,
   "apps": {
     "main": {
-      "version": "2.17",
-      "versionCode": 28,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.17.apk",
-      "sha256": "86c99c790a8757985bbe78dcdda046c35cfdfef9b0f4ce59398f5d47883f1d6f",
-      "size": 2545655,
-      "changelog": "Teach Angova: share text/links/pictures from any app into her Teach inbox and export a teach file for PC Angova to learn from. Autonomous Curiosity wandering while open (own random topics, pauses while you chat). Longer internet searching with elapsed status and Stop, 1,000-message chat thread, deeper image-model chain."
+      "version": "2.18",
+      "versionCode": 29,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.18.apk",
+      "sha256": "94e2c2408bead30993036c1299939afd516690327894fa2ffe75d360e07ee700",
+      "size": 2553910,
+      "changelog": "Freedom: while open and idle Angova chooses for herself\u2014explore, start topics, write, draw her own images, react to Teach items, restyle, or do nothing. Human-like persona. GitHub update fixes: mirror fallback, stale update-address healing, retries, real errors, download progress."
     },
     "doc": {
       "version": "2.37",
