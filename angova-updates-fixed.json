@@ -2,12 +2,12 @@
   "schema": 1,
   "apps": {
     "main": {
-      "version": "2.25",
-      "versionCode": 36,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.25.apk",
-      "sha256": "01443e0f45778f3ce2f07e2b124137b345598b5fe09825fbe23918c5cbba1532",
-      "size": 2566198,
-      "changelog": "\ud83c\udf31 Trial settings locked simple: keyless testers see looks, voice, memory and a simple Updates check only \u2014 brain, rename, smart-home, backup/restore and update-address controls are hidden so nothing can break her. Adding your own free key unlocks everything."
+      "version": "2.27",
+      "versionCode": 38,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.27.apk",
+      "sha256": "d931d0b99d7c351724d63ae30efa24a7c42fabe9ee9cc8342383f23080e155d8",
+      "size": 2570294,
+      "changelog": "\ud83c\udf99\ufe0f Mic instant-off fixed (auto-retry, double-tap guard) + \ud83c\udfa8 image awareness: she knows when she drew a picture and can draw a self-portrait in a look she chooses."
     },
     "doc": {
       "version": "2.55",
