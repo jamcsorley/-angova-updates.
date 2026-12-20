@@ -10,12 +10,12 @@
       "changelog": "Rude-back banter: if you're rude to her first, she roasts back playfully. Voice fixes included."
     },
     "doc": {
-      "version": "2.51",
-      "versionCode": 62,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaDoc-v2.51.apk",
-      "sha256": "0369854f1c12f91c4207650fde870f441ef2e4fc02282a196919e8c5553e4ac0",
+      "version": "2.52",
+      "versionCode": 63,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaDoc-v2.52.apk",
+      "sha256": "3d4d4d33ad9ccd16a487b086a97ec16a1d1bc2fa07b7aaa9f51d37f685afa8fb",
       "size": 2603709,
-      "changelog": "Free chat brain upgraded (safer emergencies, deeper chart answers), no key needed for chat; saved key only for camera/scan. Settings simplified."
+      "changelog": "Updates now check by themselves when the app opens and every 3 hours \u2014 no searching needed. Tap Update now, then Android asks you to tap Install."
     },
     "work": {
       "version": "2.2",
