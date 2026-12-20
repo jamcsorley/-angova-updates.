@@ -10,12 +10,12 @@
       "changelog": "Rude-back banter: if you're rude to her first, she roasts back playfully. Voice fixes included."
     },
     "doc": {
-      "version": "2.52",
-      "versionCode": 63,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaDoc-v2.52.apk",
-      "sha256": "3d4d4d33ad9ccd16a487b086a97ec16a1d1bc2fa07b7aaa9f51d37f685afa8fb",
+      "version": "2.54",
+      "versionCode": 65,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaDoc-v2.54.apk",
+      "sha256": "59cfe36a3b6eff655ac714c243f3cb175abecc10e920518a7976b0b96600783f",
       "size": 2603709,
-      "changelog": "Updates now check by themselves when the app opens and every 3 hours \u2014 no searching needed. Tap Update now, then Android asks you to tap Install."
+      "changelog": "Small wording cleanup for other people testing Doc. Updates still check by themselves when the app opens and every 3 hours."
     },
     "work": {
       "version": "2.2",
