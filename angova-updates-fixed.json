@@ -2,12 +2,12 @@
   "schema": 1,
   "apps": {
     "main": {
-      "version": "2.22",
-      "versionCode": 33,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.22.apk",
-      "sha256": "559f521506fd439f9c2ebdf1077fea156aa8cd0c346ea3e835275eb41bb99b7e",
-      "size": 2558006,
-      "changelog": "Fix: Aura voices and cloud drawing now work on the phone (they were silently failing in v2.21). Pick Aura 1, Aura 2 Luna, or Aura 2 Asteria in Settings, or the device voice offline. Ask her to draw something."
+      "version": "2.23",
+      "versionCode": 34,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.23.apk",
+      "sha256": "949fc948b0e42b7fde9c40a1dcfd93048c553c28136c47be95a29bc93030a0aa",
+      "size": 2562102,
+      "changelog": "Share Angova: keyless 10-day free trial, no key or account \u2014 send people the link/QR. After 10 days she stops and prompts them to send Teach lessons back (opt-in, lessons only, Cloudflare mailbox) or add their own free key. Shared learning in \ud83c\udf93 Teach."
     },
     "doc": {
       "version": "2.55",
