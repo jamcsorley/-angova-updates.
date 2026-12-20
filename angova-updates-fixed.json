@@ -2,12 +2,12 @@
   "schema": 1,
   "apps": {
     "main": {
-      "version": "2.15",
-      "versionCode": 26,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.15.apk",
-      "sha256": "ae326064168d842b2f9bc9cd6a53d419546f60ac0fbbe05852485e2a1d093992",
-      "size": 2533306,
-      "changelog": "PC parity: Curiosity Mode (read-only explore, opinions/likes/dislikes, go explore, pause/frequency/topic list, auto-explore while open), web search in chat with sources, timers/reminders while open, saved list, diary/memory panel, PC backgrounds, video frame watching, read-text picture pick. Home/avatar kept. Honest limits: cloud brain, tap-to-talk, no always-wake/background timers."
+      "version": "2.17",
+      "versionCode": 28,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.17.apk",
+      "sha256": "86c99c790a8757985bbe78dcdda046c35cfdfef9b0f4ce59398f5d47883f1d6f",
+      "size": 2545655,
+      "changelog": "Teach Angova: share text/links/pictures from any app into her Teach inbox and export a teach file for PC Angova to learn from. Autonomous Curiosity wandering while open (own random topics, pauses while you chat). Longer internet searching with elapsed status and Stop, 1,000-message chat thread, deeper image-model chain."
     },
     "doc": {
       "version": "2.37",
