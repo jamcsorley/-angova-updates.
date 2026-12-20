@@ -26,20 +26,20 @@
       "changelog": "Hidden advanced settings: your API key, the update address, auto-updates and backup/restore now live tucked away in Settings \u2192 \ud83d\udd12 Advanced (collapsed), so they don't get tapped by accident. Angova Doc also auto-backs-up every 12 hours when the app is opened (saved on this phone in Downloads, never with your key, not cloud sync). Updates still check daily and the update notice still appears in chat."
     },
     "caylee": {
-      "version": "1.4",
-      "versionCode": 5,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaCaylee-v1.4.apk",
-      "sha256": "a053d25130d0d8e09370f0533c702af30502c626cee9c67772f8726bf755cf87",
-      "size": 99835,
-      "changelog": "Freedom: while open and quiet she chooses for herself\u2014explore safe topics, start a conversation, write in her diary, swing her mood, or do nothing. Human-like, less scripted. GitHub update check with backup mirrors. Volleyball/homework/snap-math unchanged."
+      "version": "1.5",
+      "versionCode": 6,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaCaylee-v1.5.apk",
+      "sha256": "7812ce4e30fb468db6e583a0bee27c31e20d8182f8e6722aec17ee1818ad7401",
+      "size": 108027,
+      "changelog": "Teach Angova: share links/pictures in, send a teach file to Dad's PC. Freedom + Teach now in Settings, polished look."
     },
     "crimson": {
-      "version": "1.1",
-      "versionCode": 2,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaCrimson-v1.1.apk",
-      "sha256": "b7a0351e4a66a98cae1e35a7b9e434b69fedc56e1c30587b7e156e1d177a9bab",
-      "size": 116219,
-      "changelog": "Freedom: while open and quiet she chooses for herself\u2014explore safe topics, start a joke/topic, write in her diary, draw her own picture, swing her mood, or do nothing. Human-like, less scripted. GitHub update check with backup mirrors. Humor/raunchy box/draw/homework/robot dog unchanged."
+      "version": "1.2",
+      "versionCode": 3,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaCrimson-v1.2.apk",
+      "sha256": "d1d8424d1066442545cf83a7875a1fd144400132a8f31d83028d12637661e539",
+      "size": 124411,
+      "changelog": "Teach Angova: share links/pictures in, send a teach file to Dad's PC. Freedom + Teach in Settings, polished look, more freedom (one hard line: no nudity/anything sexual)."
     }
   }
 }
