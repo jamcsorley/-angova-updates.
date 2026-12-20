@@ -10,12 +10,12 @@
       "changelog": "Rude-back banter: if you're rude to her first, she roasts back playfully. Voice fixes included."
     },
     "doc": {
-      "version": "2.37",
-      "versionCode": 48,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaDoc-v2.37.apk",
-      "sha256": "112af0a1b550c2c316aa24d03eb1a14514e0c0b70e1b9bdf5e217e1c4902742b",
-      "size": 2582876,
-      "changelog": "Longer Talk thread (keeps 1,000 messages), Share with Josh button so Angel can send Josh an encrypted copy to review, Saved notes search/pin/share, and a small Save to notes button in the top-right corner of each Doc reply - one tap, no copy/paste. Chart-aware possible-illness comparisons kept."
+      "version": "2.42",
+      "versionCode": 53,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaDoc-v2.42.apk",
+      "sha256": "2bf032097d382e4e4dff07ffa3555a16c2fb7f012dcaf24a527562b61a8baae4",
+      "size": 2603709,
+      "changelog": "Simpler Settings, insurance & doctors with tap-to-call, mental-health support, daily How do you feel check-in with symptoms in chat, year of symptom history with calendar recall, 3 e-book backgrounds, 3 robot choices, happy/cheerful/consoling moods, bigger text and warmer voice."
     },
     "work": {
       "version": "2.2",
