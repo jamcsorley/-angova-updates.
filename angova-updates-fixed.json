@@ -2,20 +2,20 @@
   "schema": 1,
   "apps": {
     "main": {
-      "version": "2.20",
-      "versionCode": 31,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.20.apk",
-      "sha256": "4620eec9e7733c6b89e8d8fa550dd8129db3b63fac6d468a14b6922b75a05af1",
+      "version": "2.21",
+      "versionCode": 32,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.21.apk",
+      "sha256": "0e537f155f31b615fd4654ed5faf934d20644a4b764246da8c789ee5101eba13",
       "size": 2558006,
-      "changelog": "Rude-back banter: if you're rude to her first, she roasts back playfully. Voice fixes included."
+      "changelog": "Aura voices: pick Aura 1, Aura 2 Luna, or Aura 2 Asteria in Settings, or the device voice that works offline. Internet search fixed. Drawing fixed with a free cloud artist."
     },
     "doc": {
-      "version": "2.54",
-      "versionCode": 65,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaDoc-v2.54.apk",
-      "sha256": "59cfe36a3b6eff655ac714c243f3cb175abecc10e920518a7976b0b96600783f",
+      "version": "2.55",
+      "versionCode": 66,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaDoc-v2.55.apk",
+      "sha256": "ad9202cfa6ec34adb26f9c6d4838f5c9f6f75c2a449dce024cb4d4c042e4a4d5",
       "size": 2603709,
-      "changelog": "Small wording cleanup for other people testing Doc. Updates still check by themselves when the app opens and every 3 hours."
+      "changelog": "New natural voices: pick Aura 1, Aura 2 Luna, or Aura 2 Asteria in Settings, or the device voice that works offline. If the online voice is unavailable she switches to the device voice by herself. Updates still check by themselves when the app opens and every 3 hours."
     },
     "work": {
       "version": "2.2",
