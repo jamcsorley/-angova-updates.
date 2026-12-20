@@ -10,12 +10,12 @@
       "changelog": "Rude-back banter: if you're rude to her first, she roasts back playfully. Voice fixes included."
     },
     "doc": {
-      "version": "2.42",
-      "versionCode": 53,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaDoc-v2.42.apk",
-      "sha256": "2bf032097d382e4e4dff07ffa3555a16c2fb7f012dcaf24a527562b61a8baae4",
+      "version": "2.46",
+      "versionCode": 57,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaDoc-v2.46.apk",
+      "sha256": "499f33ffbb4e5098d41c024a78dcaf301917d485da5e3f8974541b2d3d3ca7b3",
       "size": 2603709,
-      "changelog": "Simpler Settings, insurance & doctors with tap-to-call, mental-health support, daily How do you feel check-in with symptoms in chat, year of symptom history with calendar recall, 3 e-book backgrounds, 3 robot choices, happy/cheerful/consoling moods, bigger text and warmer voice."
+      "changelog": "Fix: daily check-in no longer pushes Talk/My Health buttons off the phone screen. Insurance & Doctors organized (takes your insurance on top, call to confirm underneath), Talk button stays on Talk screen, Settings condensed to short boxes, and section wording shortened throughout."
     },
     "work": {
       "version": "2.2",
@@ -23,7 +23,7 @@
       "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaWork-v2.2.apk",
       "sha256": "d9fdfde725501c968151336b58da238002b9d94968289da262fd78d063769747",
       "size": 829367,
-      "changelog": "Hidden advanced settings: your API key, the update address, auto-updates and backup/restore now live tucked away in Settings \u2192 \ud83d\udd12 Advanced (collapsed), so they don't get tapped by accident. Angova Doc also auto-backs-up every 12 hours when the app is opened (saved on this phone in Downloads, never with your key, not cloud sync). Updates still check daily and the update notice still appears in chat."
+      "changelog": "Hidden advanced settings: your API key, the update address, auto-updates and backup/restore now live tucked away in Settings → 🔒 Advanced (collapsed), so they don't get tapped by accident. Angova Doc also auto-backs-up every 12 hours when the app is opened (saved on this phone in Downloads, never with your key, not cloud sync). Updates still check daily and the update notice still appears in chat."
     },
     "caylee": {
       "version": "1.6",
