@@ -2,12 +2,12 @@
   "schema": 1,
   "apps": {
     "main": {
-      "version": "2.19",
-      "versionCode": 30,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.19.apk",
-      "sha256": "4c8621e74b06e0488ef19a30ae1443b7908a6f783780b9acee8e9965f890dc15",
+      "version": "2.20",
+      "versionCode": 31,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.20.apk",
+      "sha256": "4620eec9e7733c6b89e8d8fa550dd8129db3b63fac6d468a14b6922b75a05af1",
       "size": 2558006,
-      "changelog": "Voice fix: Hear this on every reply, call-audio detection and queued speech, TTS watchdogs/retries, visible voice errors with Try voice again. Freedom + GitHub mirror fixes from 2.18 included."
+      "changelog": "Rude-back banter: if you're rude to her first, she roasts back playfully. Voice fixes included."
     },
     "doc": {
       "version": "2.37",
