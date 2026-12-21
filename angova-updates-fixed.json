@@ -10,12 +10,12 @@
       "changelog": "Fix: Check for updates now shows Checking\u2026 and its answer right under the button (it was answering far below Backup, so it looked like nothing happened)."
     },
     "doc": {
-      "version": "2.55",
-      "versionCode": 66,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaDoc-v2.55.apk",
-      "sha256": "ad9202cfa6ec34adb26f9c6d4838f5c9f6f75c2a449dce024cb4d4c042e4a4d5",
+      "version": "2.56",
+      "versionCode": 67,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/AngovaDoc-v2.56.apk",
+      "sha256": "d317597ea00a7009cb7b2e2bd72c988802ea8200840e6780d97ffd85fa1b4436",
       "size": 2603709,
-      "changelog": "New natural voices: pick Aura 1, Aura 2 Luna, or Aura 2 Asteria in Settings, or the device voice that works offline. If the online voice is unavailable she switches to the device voice by herself. Updates still check by themselves when the app opens and every 3 hours."
+      "changelog": "Your key works for chat again: with your NVIDIA key saved in Settings, Doc talks through your key with no free-service limits. No key? The free service still answers as backup."
     },
     "work": {
       "version": "2.2",
