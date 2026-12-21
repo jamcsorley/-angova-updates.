@@ -2,12 +2,12 @@
   "schema": 1,
   "apps": {
     "main": {
-      "version": "2.29",
-      "versionCode": 40,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.29.apk",
-      "sha256": "1b439beb3797301324593d15d8af6f284e712881cf8a469cef237065477b5a21",
+      "version": "2.30",
+      "versionCode": 41,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.30.apk",
+      "sha256": "c0b51467b6305122f18e62b40d16f843b9e7201e070618eea2077d73c2a2c589",
       "size": 2574390,
-      "changelog": "Key-only mode: with a saved NVIDIA key she runs on your key + device voice only and never touches the shared free pool, so Angova Doc keeps its full daily brain for Angel until Doc is published. Drawing/vision/scan use your key (Pollinations/Horde backup artists still free). Keyless 10-day trial unchanged."
+      "changelog": "Simpler Settings: About and every section shortened to brief explanations. Appearance now has just four looks \u2014 Midnight, Purple Dusk, Forest, and Matrix Wireframe."
     },
     "doc": {
       "version": "2.55",
