@@ -2,12 +2,12 @@
   "schema": 1,
   "apps": {
     "main": {
-      "version": "2.28",
-      "versionCode": 39,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.28.apk",
-      "sha256": "ef3adc09e366130ab1cc1ef0adfe6c01e9f0103e6243116bd24b5e8b38887c07",
+      "version": "2.29",
+      "versionCode": 40,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.29.apk",
+      "sha256": "1b439beb3797301324593d15d8af6f284e712881cf8a469cef237065477b5a21",
       "size": 2574390,
-      "changelog": "Tap her pictures to save/share, she can look at her own drawings, YOLO-style Scan items, Matrix wireframe background, Camera/Home in More (pinned right above Send), Health/Translate/Math buttons removed, better free drawing (FLUX.2-klein) with voice budget so drawing doesn't run dry."
+      "changelog": "Key-only mode: with a saved NVIDIA key she runs on your key + device voice only and never touches the shared free pool, so Angova Doc keeps its full daily brain for Angel until Doc is published. Drawing/vision/scan use your key (Pollinations/Horde backup artists still free). Keyless 10-day trial unchanged."
     },
     "doc": {
       "version": "2.55",
