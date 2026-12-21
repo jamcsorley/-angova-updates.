@@ -2,12 +2,12 @@
   "schema": 1,
   "apps": {
     "main": {
-      "version": "2.32",
-      "versionCode": 43,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.32.apk",
-      "sha256": "3c521fba18b2bc7630346554cac218d38c8c6ac59aa1552c317ac4dd93633e3f",
+      "version": "2.33",
+      "versionCode": 44,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.33.apk",
+      "sha256": "c9f1e870b6d827ad995d7d123791279d5be663eaed3d8bfc1305b3e7ad0b16ac",
       "size": 2631818,
-      "changelog": "Fix: the \u22ef More button works again \u2014 pinned at the right of the tools row, always tappable, with a failsafe tap handler. Settings tabs also hardened."
+      "changelog": "Settings \u2192 More trimmed short and simple. First open now asks for your key (paste the one Josh gave you) or start the free 10-day trial."
     },
     "doc": {
       "version": "2.55",
