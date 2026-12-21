@@ -2,12 +2,12 @@
   "schema": 1,
   "apps": {
     "main": {
-      "version": "2.30",
-      "versionCode": 41,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.30.apk",
-      "sha256": "c0b51467b6305122f18e62b40d16f843b9e7201e070618eea2077d73c2a2c589",
-      "size": 2574390,
-      "changelog": "Simpler Settings: About and every section shortened to brief explanations. Appearance now has just four looks \u2014 Midnight, Purple Dusk, Forest, and Matrix Wireframe."
+      "version": "2.31",
+      "versionCode": 42,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.31.apk",
+      "sha256": "9d7a3f0624d7f354ba32a837ef215f3aef99528c981064636e351999d555ebc3",
+      "size": 2631818,
+      "changelog": "Neat Settings tabs: Look, Brain, Memory, More. Three looks only \u2014 Midnight, Purple Dusk, Matrix Wireframe (Forest removed). Three avatars only \u2014 desktop pink wireframe, friendly robot, ghost; the phone now uses the desktop avatar image. Avatar and brain wording cut way down."
     },
     "doc": {
       "version": "2.55",
