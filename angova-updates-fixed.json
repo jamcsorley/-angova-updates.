@@ -2,12 +2,12 @@
   "schema": 1,
   "apps": {
     "main": {
-      "version": "2.33",
-      "versionCode": 44,
-      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.33.apk",
-      "sha256": "c9f1e870b6d827ad995d7d123791279d5be663eaed3d8bfc1305b3e7ad0b16ac",
+      "version": "2.34",
+      "versionCode": 45,
+      "apkUrl": "https://raw.githubusercontent.com/jamcsorley/-angova-updates./main/Angova-v2.34.apk",
+      "sha256": "9ba759726e77c7dff4473a45096051ab23f2077cf58627c709bfffd9786dd462",
       "size": 2631818,
-      "changelog": "Settings \u2192 More trimmed short and simple. First open now asks for your key (paste the one Josh gave you) or start the free 10-day trial."
+      "changelog": "Fix: Check for updates now shows Checking\u2026 and its answer right under the button (it was answering far below Backup, so it looked like nothing happened)."
     },
     "doc": {
       "version": "2.55",
